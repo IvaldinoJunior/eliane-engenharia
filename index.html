@@ -411,10 +411,9 @@
 (function () {
   "use strict";
 
-  // O link do WhatsApp fica num lugar só, para trocar fácil quando o Ivaldino mandar o dele.
-  var LINK_WHATSAPP = "https://wa.me/5598984508407?text=" + encodeURIComponent(
-    "Olá, Eliane! Vi o seu site e quero um orçamento."
-  );
+  // O link do WhatsApp fica num lugar só. Este veio pronto da Eliane, pelo
+  // próprio WhatsApp, em 2026-12-31. Para trocar, mexa só nesta linha.
+  var LINK_WHATSAPP = "https://wa.me/5598984508407?text=Vamos%20conversar%3F%20Quero%20fazer%20um%20or%C3%A7amento%F0%9F%92%BB.";
 
   var zaps = document.querySelectorAll("[data-zap]");
   for (var i = 0; i < zaps.length; i++) {
